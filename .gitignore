@@ -1,0 +1,36 @@
+# ── Build outputs ──
+target/
+build/
+dist/
+out/
+
+# ── Dependencies ──
+node_modules/
+
+# ── Environment / secrets ──
+.env
+
+# ── IDE / editor ──
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# ── OS artifacts ──
+.DS_Store
+Thumbs.db
+
+# ── Java / Maven ──
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+
+# ── Python (if any tooling) ──
+__pycache__/
+.pytest_cache/
+
+# ── Test / coverage ──
+coverage/
